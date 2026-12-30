@@ -13,6 +13,12 @@
 | Private AI | Locally hosted models and document search for teams that need control over where data is processed. |
 | [Process automation](https://huelvainformatica.com/automatizacion-empresas-huelva/) | Workflows that validate incoming requests, reduce duplicate entries and flag exceptions for human review. |
 
+## Featured Projects
+
+**[HI Storage Monitor](https://github.com/huelvainformatica/hi-storage-monitor)**
+
+A native KDE Plasma 6 widget for Linux. Track local drives, Google Drive and Hetzner Storage Box, explore usage history and get alerts before space runs out.
+
 ## Technology
 
 ![Rust](https://img.shields.io/badge/Rust-111D2A?style=flat-square&logo=rust&logoColor=F0C600) ![Python](https://img.shields.io/badge/Python-111D2A?style=flat-square&logo=python&logoColor=F0C600) ![TypeScript](https://img.shields.io/badge/TypeScript-111D2A?style=flat-square&logo=typescript&logoColor=F0C600) ![Flutter](https://img.shields.io/badge/Flutter-111D2A?style=flat-square&logo=flutter&logoColor=F0C600) ![Astro](https://img.shields.io/badge/Astro-111D2A?style=flat-square&logo=astro&logoColor=F0C600)
